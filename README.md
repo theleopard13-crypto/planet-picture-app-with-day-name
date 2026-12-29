@@ -12,6 +12,14 @@ ring, with the day's name at the bottom.
 The widget changes at local midnight, with an hourly check as a backup. It works
 offline and needs no permissions. Android 8 (API 26) or newer.
 
+## Install
+
+**[Download PlanetDay.apk](https://github.com/theleopard13-crypto/planet-picture-app-with-day-name/releases/latest/download/PlanetDay.apk)**
+(latest release)
+
+Open the file on your phone and allow installing from unknown sources if asked.
+Then open the app and tap **Add to Home screen** to place the widget.
+
 ## Build
 
 Needs JDK 17 or newer and the Android SDK (platform 35).
