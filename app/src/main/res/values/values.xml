@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Planet Day</string>
+    <string name="add_widget">Add to Home screen</string>
+    <string name="preview_day">Saturday</string>
+    <string name="widget_description">The planet of the day, with the day’s name</string>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>
